@@ -1,0 +1,35 @@
+{
+  "name": "pkg-weekly-stats",
+  "version": "1.0.1",
+  "description": "Show weekly NPM download stats and version breakdown for any package in the terminal",
+  "keywords": [
+    "npm",
+    "stats",
+    "downloads",
+    "npm-stats",
+    "npm-downloads",
+    "weekly-downloads",
+    "package-stats",
+    "download-stats",
+    "weekly-stats"
+  ],
+  "license": "MIT",
+  "author": "silentcoding",
+  "bin": {
+    "pkg-weekly-stats": "index.js",
+    "pkgstats": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "stats": "node index.js"
+  }
+}
